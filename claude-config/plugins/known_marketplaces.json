@@ -1,0 +1,18 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "/Users/Nick/.claude/plugins/marketplaces/claude-plugins-official",
+    "lastUpdated": "2026-07-20T01:39:59.400Z"
+  },
+  "superpowers-marketplace": {
+    "source": {
+      "source": "github",
+      "repo": "obra/superpowers-marketplace"
+    },
+    "installLocation": "/Users/Nick/.claude/plugins/marketplaces/superpowers-marketplace",
+    "lastUpdated": "2026-07-20T01:40:01.395Z"
+  }
+}

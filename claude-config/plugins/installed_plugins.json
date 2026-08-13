@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "plugins": {
+    "superpowers@claude-plugins-official": [
+      {
+        "scope": "project",
+        "installPath": "/Users/Nick/.claude/plugins/cache/claude-plugins-official/superpowers/5.0.6",
+        "version": "5.0.6",
+        "installedAt": "2026-03-27T14:30:16.743Z",
+        "lastUpdated": "2026-03-27T14:30:16.743Z",
+        "gitCommitSha": "eafe962b18f6c5dc70fb7c8cc7e83e61f4cdde06",
+        "projectPath": "/Users/Nick"
+      }
+    ]
+  }
+}

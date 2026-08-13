@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "workstation-v2",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "7790", "--directory", "$HOME/inbound-marketing-platform/prototype"],
+      "port": 7790
+    }
+  ]
+}

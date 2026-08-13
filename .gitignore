@@ -1,0 +1,34 @@
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.backup
+__pycache__/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+
+# Claude runtime and private state
+history.jsonl
+projects/
+sessions/
+session-env/
+shell-snapshots/
+tasks/
+cache/
+logs/
+backups/
+ide/
+
+# Desktop application data and credentials
+Cookies*
+Local Storage/
+Session Storage/
+IndexedDB/
+WebStorage/
+Partitions/
+buddy-tokens.json
+ant-did
+
